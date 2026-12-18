@@ -40,8 +40,11 @@ you close the tab. You type it again next time.
   value, slope and on-screen angle, the gap between them, when they last crossed, and when they'd meet at their
   current slopes.
 - **Every interval** from 5 minutes to monthly, with pre- and post-market bars where your data source has them.
+- **Four chart types**: candles, Heikin-Ashi, Renko and Kagi. Renko's brick and Kagi's reversal default to the
+  14-bar ATR of the interval, or type your own. Studies and averages run on the bricks or lines you see.
 - **Draw lines and levels.** Move, extend, recolor, undo, and get an alert with a sound when the price crosses one.
-- **Live prices** for the chart and your watch list, from Yahoo's stream or your data source's.
+- **Live prices** for the chart and your watch list, from Yahoo's stream or your data source's, with a countdown to
+  the next candle under the last price.
 - **Splits, dividends and earnings** marked on the chart where your data source has them, and dividend-adjusted
   prices if you want them.
 
@@ -86,6 +89,7 @@ older than Yahoo's 60 days.
 | Drag the price axis, double-click it | Stretch the price scale, reset it |
 | **/** | Type a new symbol |
 | ☆ | Add the symbol to your watch list |
+| Chart type list, box next to it | Candles, Heikin-Ashi, Renko or Kagi; Renko's brick or Kagi's reversal (empty for the ATR) |
 | Pencil | Drawing on: draw, move and click lines for color, extend and alert |
 | **Shift** with a drawing tool | Keep the tool on |
 | Two-lines button, then click two lines | Compare them wherever you point |
