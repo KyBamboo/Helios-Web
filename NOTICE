@@ -1,0 +1,44 @@
+Helios - notices
+
+Helios is under the Mozilla Public License 2.0 (see LICENSE). Seven of its studies are translations of scripts
+that other people published on TradingView in Pine Script under MPL 2.0. Their authors keep the copyright, and
+each is credited here and in the panel beside the study. Helios's own code is Copyright (c) 2026 Kyle Tucker.
+
+The whole page is one file, and MPL 2.0 covers every file that holds MPL code. That is why Helios is MPL 2.0 and
+not MIT. MPL 2.0 allows any use, commercial included; changes to the file must be shared under the same license.
+
+relay/yahoo-relay.js is a separate file under the MIT License, Copyright (c) 2026 Kyle Tucker: it holds no MPL code.
+
+The colors and the layout on the chart follow the originals. The names and hints in the panel, the drawing code,
+the data feeds and the rest of the page were written for Helios.
+
+------------------------------------------------------------------------------
+Mozilla Public License 2.0
+
+   DOTS [CHE]                                    (c) chervolino
+   Radius Trend [ChartPrime]                     (c) ChartPrime
+       https://www.tradingview.com/script/4KIHf36j
+   Support and Resistance (High Volume Boxes)    (c) ChartPrime
+       https://www.tradingview.com/script/Uz2AJ0i4
+   Auto Trendline [DojiEmoji]                    (c) DojiEmoji
+   Machine Learning: Lorentzian Classification   (c) jdehorty
+       with parts of his MLExtensions and KernelFunctions libraries
+   Parametric Corrective Linear Moving Averages  (c) alexgrover
+   Position Cost Distribution                    (c) algotraderdev
+
+------------------------------------------------------------------------------
+Written for Helios
+
+   Volume Profile, Dividends by year, and the rolling Volatility, Mean return, Variance and Cumulative return.
+
+   The moving averages are formulas, written out from their definitions: SMA, EMA, the 3-pole super smoother
+   shown as "3pss" (John F. Ehlers), the Hull moving average (Alan Hull) and the EHMA, THMA and smoothed Hull
+   variants of it, and the Damped Sine Wave Weighted Filter shown as "DSWF".
+
+------------------------------------------------------------------------------
+Left out
+
+   Helios's private build has 16 more studies. They are not in this page because five are under Creative Commons
+   Attribution-NonCommercial-ShareAlike 4.0 and the license of the other eleven is not known.
+
+Helios is not connected with or endorsed by TradingView, Twelve Data, Alpha Vantage, Yahoo or any author above.
