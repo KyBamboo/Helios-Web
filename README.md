@@ -34,8 +34,9 @@ you close the tab. You type it again next time.
   PCLMA, Position Cost Distribution, volume profile, dividends by year, and rolling volatility, mean return,
   variance and cumulative return. Each has its own settings, and most can run on another timeframe than the
   chart's.
-- **251 moving averages**: 248 in 8 families (SMA, EMA, 3-pole super smoother, Hull and three Hull variants, DSWF),
-  from 5-minute to weekly, plus the Close Drill set (5-minute 9 and 16 averages and a 21 Hull), all on one chart.
+- **255 moving averages**: 248 in 8 families (SMA, EMA, 3-pole super smoother, Hull and three Hull variants, DSWF),
+  from 5-minute to weekly, plus three sets: Close Drill (5-minute 9 and 16 averages and a 21 Hull), Tangle Love
+  (15-minute Hull Smooth 200 and 5-minute Hull 200) and Ramp Closer (15-minute Hull 50 and 100). All on one chart.
 - **Compare two lines.** Pick two averages or drawn lines, then point anywhere. The right column shows each one's
   value, slope and on-screen angle, the gap between them, when they last crossed, and when they'd meet at their
   current slopes.
